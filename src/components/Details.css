@@ -1,0 +1,67 @@
+/* Details.css */
+.details-section {
+  height: 300vh;
+  background: #000;
+  position: relative;
+  z-index: 5;
+}
+
+.details-container {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 0 5%;
+}
+
+.details-text-wrapper {
+  text-align: center;
+  max-width: 800px;
+}
+
+.heading-secondary {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+  letter-spacing: -0.02em;
+}
+
+.details-description {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.details-visual {
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 16/9;
+  background: linear-gradient(45deg, rgba(255,255,255,0.05), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.abstract-shape {
+  width: 150px;
+  height: 150px;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  background: linear-gradient(135deg, #a855f7, #3b82f6);
+  animation: morph 8s ease-in-out infinite;
+  filter: blur(20px);
+}
+
+@keyframes morph {
+  0%, 100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  34% { border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%; }
+  67% { border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%; }
+}
